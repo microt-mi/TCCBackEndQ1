@@ -1,0 +1,44 @@
+[
+  {
+    "ContainingType": "BackendAPI.Controllers.UserManageController",
+    "Method": "GetData",
+    "RelativePath": "api/UserManage",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BackendAPI.Controllers.UserManageController",
+    "Method": "GetDataView",
+    "RelativePath": "api/UserManage/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BackendAPI.Controllers.UserManageController",
+    "Method": "CreateUser",
+    "RelativePath": "api/UserManage/CreateUser",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "user",
+        "Type": "BackendAPI.Models.UserInfo",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
